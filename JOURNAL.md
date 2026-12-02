@@ -18,3 +18,15 @@ anyway let me try to explain the dimensions a little
 * also the 20mm of the triangle that is filled in ensures it doesnt collapse but 20mm was completely arbitrary
 
 yeah they dont call me the cad master for nothing<br>anyway i did get it printed it took less than 10 minutes and it works like super well as an isolated part but video is soonTM because im like 4 multiverses from home
+
+# oops i slacked off for a while and also i forgot to document some unimportnat monkeying 
+i'll add pictures soonTM but i made like a seal in circuit or something by staring at diagrams online and then soldering random stuff together in parallel with a relay. it lowkey makes sense though if you draw out the schematic. apparently its bistable so i lowkey made the worlds worst logic gate. i feel like a computer engineer
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/ef6f0b86-44d0-4d64-9189-7cd059b4c9bb" />
+
+# lowkey like the day of mason
+erm while everyone else was out partying i was uhhh also out partying so the morning of mason i had to huss together a build in 20 minutes
+
+https://drive.google.com/file/u/1/d/1z7Q-AdPHrZl0gVZ-0DFZfM2ZI8_adWt3/view?usp=sharing
+
+here's a link to the mason submission video where i talk through the mechanism i may document it later especially if i end up using the same deisng for big boyce. oh yeah btw ts scored **679** points at masno
